@@ -1,0 +1,373 @@
+[
+ {
+  "due": "2027-01-01T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-05_01-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-05_01-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-02T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-06_02-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-06_02-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-03T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-07_03-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-07_03-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-03T19:00:00-03:00",
+  "type": "post",
+  "text": "Cinco títulos de missões reais de Python. Se você entendeu metade, está pronto para começar.\n\nConte nos comentários quantos você entendeu sem traduzir.\n\nLink na bio: codelingua.site\n\n#inglês #programação #inglêsparaprogramadores #aprenderinglês #devbrasil",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-07_03-01/feed-1.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-04T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-08_04-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-08_04-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-05T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-09_05-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-09_05-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-05T19:00:00-03:00",
+  "type": "reel",
+  "text": "“Expected an indented block” quer dizer que faltou o recuo. Depois dos dois pontos, a próxima linha entra quatro espaços.\n\nLink na bio: codelingua.site\n\n#python #programação #inglês #aprenderprogramação #devbrasil",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-09_05-01/reel.mp4"
+  ]
+ },
+ {
+  "due": "2027-01-06T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-10_06-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-10_06-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-06T19:00:00-03:00",
+  "type": "post",
+  "text": "Fora do código, string é corda ou barbante. No código, é uma sequência de letras, uma depois da outra, como contas em um fio.\n\nLink na bio: codelingua.site\n\n#python #programação #inglês #aprenderprogramação #devbrasil",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-10_06-01/feed-1.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-07T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-11_07-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-11_07-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-07T19:00:00-03:00",
+  "type": "post",
+  "text": "Library não é livraria. Actually não é atualmente. Salve antes de ler a próxima documentação.\n\nQual já enganou você?\n\nLink na bio: codelingua.site\n\n#inglês #programação #inglêsparaprogramadores #aprenderinglês #devbrasil",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-11_07-01/feed-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-11_07-01/feed-2.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-11_07-01/feed-3.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-11_07-01/feed-4.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-11_07-01/feed-5.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-11_07-01/feed-6.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-11_07-01/feed-7.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-08T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-12_08-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-12_08-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-09T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-13_09-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-13_09-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-09T19:00:00-03:00",
+  "type": "post",
+  "text": "“It works on my machine” é a frase em inglês que todo programador aprende primeiro.\n\nMarque quem já disse isso hoje.\n\nLink na bio: codelingua.site\n\n#inglês #programação #inglêsparaprogramadores #aprenderinglês #devbrasil",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-13_09-01/feed-1.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-10T21:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-14_10-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-14_10-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-10T19:00:00-03:00",
+  "type": "post",
+  "text": "Três linhas vão aparecer. Quais?\n\nComente antes de olhar os stories.\n\nLink na bio: codelingua.site\n\n#python #programação #inglês #aprenderprogramação #devbrasil",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-14_10-01/feed-1.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-11T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-15_11-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-15_11-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-11T19:00:00-03:00",
+  "type": "post",
+  "text": "Verbo primeiro, nomes depois. Você não precisa entender todas as palavras para saber o que fazer.\n\nSalve e use na próxima missão.\n\nLink na bio: codelingua.site\n\n#inglês #programação #inglêsparaprogramadores #aprenderinglês #devbrasil",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-15_11-01/feed-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-15_11-01/feed-2.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-15_11-01/feed-3.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-15_11-01/feed-4.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-15_11-01/feed-5.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-15_11-01/feed-6.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-12T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-16_12-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-16_12-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-12T19:00:00-03:00",
+  "type": "reel",
+  "text": "Create, store, print, return, update. Com estes cinco você entende boa parte do que uma missão pede.\n\nLink na bio: codelingua.site\n\n#inglês #programação #inglêsparaprogramadores #aprenderinglês #devbrasil",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-16_12-01/reel.mp4"
+  ]
+ },
+ {
+  "due": "2027-01-13T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-17_13-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-17_13-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-13T19:00:00-03:00",
+  "type": "post",
+  "text": "Em uma conversa, argument é discussão. No código, é o valor que você entrega para a função. Aqui, “Maya”.\n\nLink na bio: codelingua.site\n\n#python #programação #inglês #aprenderprogramação #devbrasil",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-17_13-01/feed-1.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-14T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-18_14-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-18_14-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-14T19:00:00-03:00",
+  "type": "post",
+  "text": "TypeError é o Python dizendo que os tipos não combinam. Str é texto, int é número inteiro. Troque o + por vírgula e siga a vida.\n\nLink na bio: codelingua.site\n\n#python #programação #inglês #aprenderprogramação #devbrasil",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-18_14-01/feed-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-18_14-01/feed-2.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-18_14-01/feed-3.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-18_14-01/feed-4.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-18_14-01/feed-5.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-18_14-01/feed-6.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-15T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-19_15-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-19_15-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-15T19:00:00-03:00",
+  "type": "reel",
+  "text": "Listas em Python começam no zero. Então words[1] é o segundo item. Todo mundo erra uma vez.\n\nLink na bio: codelingua.site\n\n#python #programação #inglês #aprenderprogramação #devbrasil",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-19_15-01/reel.mp4"
+  ]
+ },
+ {
+  "due": "2027-01-16T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-20_16-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-20_16-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-16T19:00:00-03:00",
+  "type": "post",
+  "text": "“Read the error message”: leia a mensagem de erro. Ela costuma dizer o arquivo, a linha e o motivo.\n\nQuantos minutos você já perdeu na linha errada?\n\nLink na bio: codelingua.site\n\n#inglês #programação #inglêsparaprogramadores #aprenderinglês #devbrasil",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-20_16-01/feed-1.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-17T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-21_17-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-21_17-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-18T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-22_18-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-22_18-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-18T19:00:00-03:00",
+  "type": "post",
+  "text": "Select title from books where price is less than 30. Você acabou de ler SQL.\n\nAs 50 missões de SQL estão nos planos Iniciante e Pro.\n\nLink na bio: codelingua.site\n\n#sql #bancodedados #programação #inglês #devbrasil",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-22_18-01/feed-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-22_18-01/feed-2.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-22_18-01/feed-3.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-22_18-01/feed-4.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-22_18-01/feed-5.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-22_18-01/feed-6.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-22_18-01/feed-7.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-19T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-23_19-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-23_19-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-20T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-24_20-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-24_20-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-20T19:00:00-03:00",
+  "type": "post",
+  "text": "Handle an error é tratar um erro: você já espera que ele aconteça e decide o que fazer. Aqui, o programa avisa em vez de parar.\n\nLink na bio: codelingua.site\n\n#python #programação #inglês #aprenderprogramação #devbrasil",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-24_20-01/feed-1.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-21T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-25_21-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-25_21-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-21T19:00:00-03:00",
+  "type": "post",
+  "text": "Não prometemos fluência em 30 dias. Prometemos missões em inglês, código corrigido na hora e um pássaro de mau humor.\n\nFicou alguma pergunta? Deixe nos comentários.\n\nLink na bio: codelingua.site\n\n#inglês #programação #inglêsparaprogramadores #aprenderinglês #devbrasil",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-25_21-01/feed-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-25_21-01/feed-2.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-25_21-01/feed-3.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-25_21-01/feed-4.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-25_21-01/feed-5.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-25_21-01/feed-6.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-22T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-26_22-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-26_22-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-23T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-27_23-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-27_23-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-23T19:00:00-03:00",
+  "type": "post",
+  "text": "Copiar código não é o problema. Não saber o que ele faz, sim. Leia linha por linha antes de colar.\n\nMarque alguém que precisava ler isso.\n\nLink na bio: codelingua.site\n\n#inglês #programação #inglêsparaprogramadores #aprenderinglês #devbrasil",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-27_23-01/feed-1.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-24T21:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-28_24-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-28_24-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-24T19:00:00-03:00",
+  "type": "post",
+  "text": "Len vem de length, comprimento. Com essa dica, já dá para responder.\n\nComente antes de olhar os stories.\n\nLink na bio: codelingua.site\n\n#python #programação #inglês #aprenderprogramação #devbrasil",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-28_24-01/feed-1.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-25T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-29_25-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-29_25-01/story-2.jpg"
+  ]
+ },
+ {
+  "due": "2027-01-26T12:00:00-03:00",
+  "type": "story",
+  "media": [
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-30_26-01/story-1.jpg",
+   "https://raw.githubusercontent.com/maltezgabriel55-boop/Teste-Impacta/social-codelingua/dia-30_26-01/story-2.jpg"
+  ]
+ }
+]
